@@ -1,0 +1,106 @@
+{\rtf1\ansi\deff0
+{\fonttbl
+{\f0 Calibri;}
+{\f1 Calibri Light;}
+}
+{\colortbl;
+\red11\green58\blue117;
+\red31\green90\blue166;
+\red244\green246\blue248;
+\red247\green250\blue255;
+\red89\green89\blue89;
+}
+\paperw16838\paperh11906\margl720\margr720\margt720\margb720
+\fs22
+
+\pard\qc\cf1\b\f1\fs36 Supplier Performance Dashboard\par
+\pard\qc\cf5\b0\f0\fs18 Business Unit: All  |  Date Range: Last 12 Months  |  Generated On: <?format-date:sysdate();'DD-MON-YYYY HH24:MI'?>\par
+\par
+
+\pard\cf1\b\fs22 Executive Summary\par
+\pard\cf0\b0\fs21
+Total Suppliers: <?count:ROW/VENDOR_ID?>\line
+Total PO Value: <?format-number:sum(ROW/TOTAL_PO_VALUE);'999G999G999G990D00'?>\line
+Avg On-Time Delivery \u37? : <?format-number:avg(ROW/ON_TIME_DELIVERY_RATE);'990D00'?>\u37?\line
+Avg Fulfillment \u37? : <?format-number:avg(ROW/DELIVERY_FULFILLMENT_RATE);'990D00'?>\u37?\par
+\par
+
+\pard\cf1\b\fs22 Supplier Performance Details\par
+\pard\cf0\b0\fs18
+(Sorted by On-Time \u37?  desc, then Total PO Value desc)\par
+\par
+
+\trowd\trgaph108\trleft0
+\clcbpat2\cellx900
+\clcbpat2\cellx3200
+\clcbpat2\cellx4200
+\clcbpat2\cellx5200
+\clcbpat2\cellx6400
+\clcbpat2\cellx7600
+\clcbpat2\cellx8700
+\clcbpat2\cellx9800
+\clcbpat2\cellx10900
+\clcbpat2\cellx11950
+\clcbpat2\cellx12950
+\clcbpat2\cellx13950
+\clcbpat2\cellx15300
+\clcbpat2\cellx16800
+\pard\intbl\qc\cf0\b Vendor ID\cell
+\pard\intbl\qc\cf0\b Supplier Name\cell
+\pard\intbl\qc\cf0\b Total POs\cell
+\pard\intbl\qc\cf0\b Line Items\cell
+\pard\intbl\qc\cf0\b Qty Ordered\cell
+\pard\intbl\qc\cf0\b Qty Received\cell
+\pard\intbl\qc\cf0\b Fulfillment \u37?\cell
+\pard\intbl\qc\cf0\b On-Time Deliveries\cell
+\pard\intbl\qc\cf0\b On-Time \u37?\cell
+\pard\intbl\qc\cf0\b Avg Days Late\cell
+\pard\intbl\qc\cf0\b Max Late\cell
+\pard\intbl\qc\cf0\b Min Early\cell
+\pard\intbl\qc\cf0\b Total PO Value\cell
+\pard\intbl\qc\cf0\b Recent PO Date\cell
+\row
+
+<?for-each:ROW?>
+\trowd\trgaph108\trleft0
+\clcbpat4\cellx900
+\clcbpat4\cellx3200
+\clcbpat4\cellx4200
+\clcbpat4\cellx5200
+\clcbpat4\cellx6400
+\clcbpat4\cellx7600
+\clcbpat4\cellx8700
+\clcbpat4\cellx9800
+\clcbpat4\cellx10900
+\clcbpat4\cellx11950
+\clcbpat4\cellx12950
+\clcbpat4\cellx13950
+\clcbpat4\cellx15300
+\clcbpat4\cellx16800
+\pard\intbl\qr <?VENDOR_ID?>\cell
+\pard\intbl\ql <?VENDOR_NAME?>\cell
+\pard\intbl\qr <?TOTAL_PURCHASE_ORDERS?>\cell
+\pard\intbl\qr <?TOTAL_LINE_ITEMS?>\cell
+\pard\intbl\qr <?TOTAL_QTY_ORDERED?>\cell
+\pard\intbl\qr <?TOTAL_QTY_RECEIVED?>\cell
+\pard\intbl\qr <?format-number:DELIVERY_FULFILLMENT_RATE;'990D00'?>\u37?\cell
+\pard\intbl\qr <?ON_TIME_DELIVERIES?>\cell
+\pard\intbl\qr <?format-number:ON_TIME_DELIVERY_RATE;'990D00'?>\u37?\cell
+\pard\intbl\qr <?format-number:AVG_DAYS_LATE;'990D00'?>\cell
+\pard\intbl\qr <?MAX_DAYS_LATE?>\cell
+\pard\intbl\qr <?MIN_DAYS_EARLY?>\cell
+\pard\intbl\qr <?format-number:TOTAL_PO_VALUE;'999G999G999G990D00'?>\cell
+\pard\intbl\qc <?format-date:RECENT_PO_DATE;'DD-MON-YYYY'?>\cell
+\row
+<?end for-each?>
+
+\par
+\pard\cf1\b\fs22 Performance Bands\par
+\pard\cf0\b0\fs20
+Green  : On-Time \u37?  >= 90 and Fulfillment \u37?  >= 95\line
+Amber  : On-Time \u37?  75-89.99 or Fulfillment \u37?  85-94.99\line
+Red    : On-Time \u37?  < 75 or Fulfillment \u37?  < 85\par
+\par
+
+\pard\qc\cf5\fs16 Oracle Fusion Cloud Procurement  |  Confidential\par
+}

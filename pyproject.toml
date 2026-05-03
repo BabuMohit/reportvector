@@ -1,0 +1,14 @@
+[tool.basedpyright]
+# Point type checker at the project virtual env so imports resolve after:
+#   python -m venv .venv
+#   .\.venv\Scripts\Activate.ps1
+#   pip install -r requirements.txt
+venvPath = "."
+venv = ".venv"
+pythonPlatform = "Windows"
+
+[tool.pyright]
+# Some VS Code setups read `tool.pyright`; duplicating avoids editor drift.
+venvPath = "."
+venv = ".venv"
+pythonPlatform = "Windows"

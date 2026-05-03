@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environment
+.venv/
+
+# Local Chroma persistence (generated; recreate with build/import scripts)
+chroma_db/
+
+# Secrets / local env overrides
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.idea/
+.vscode/settings.local.json
+.DS_Store
+Thumbs.db
